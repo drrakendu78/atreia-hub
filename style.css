@@ -42,6 +42,8 @@ a { color: inherit; }
 /* ── En-tête ── */
 .tete { position: fixed; z-index: 30; inset: 0 0 auto 0; display: flex; align-items: center; gap: 26px; padding: clamp(14px, 3.3vh, 30px) var(--bord); border-bottom: 1px solid transparent; transition: background-color .25s ease, border-color .25s ease, padding .3s var(--ease-out); }
 .tete.solide { padding-block: 12px; background: rgba(12, 13, 20, .84); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); border-bottom-color: var(--trait); }
+/* sans script, la barre reste pleine : rien ne la rend transparente au bon moment */
+html:not(.js) .tete { padding-block: 12px; background: rgba(12, 13, 20, .92); border-bottom-color: var(--trait); }
 .marque { display: flex; align-items: center; gap: 10px; font: 700 16px/1 var(--titre); letter-spacing: 0.125em; color: var(--creme); text-decoration: none; white-space: nowrap; }
 .marque img { width: 24px; height: 24px; }
 .tete nav { margin-left: auto; font-size: 14px; }

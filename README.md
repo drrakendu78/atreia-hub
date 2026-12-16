@@ -2,7 +2,7 @@
 
 Le compagnon de tes jeux : **Aion 2**, **Diablo IV** et **Path of Exile 2** dans une seule appli, gratuite, pour Windows 10 et 11.
 
-**[Télécharger la dernière version](https://github.com/drrakendu78/atreia-hub/releases/latest/download/AtreiaHub-setup.exe)** · [Le site](https://drrakendu78.github.io/atreia-hub/) · [Toutes les versions](https://github.com/drrakendu78/atreia-hub/releases)
+**[Télécharger](https://drrakendu78.github.io/atreia-hub/)** (le site)
 
 Installée une fois, l'appli se met à jour toute seule.
 

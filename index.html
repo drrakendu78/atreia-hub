@@ -3,107 +3,202 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Atreia Hub — le compagnon de tes jeux</title>
-  <meta name="description" content="Atreia Hub, l’appli gratuite pour Windows qui accompagne Aion 2, Diablo IV et Path of Exile 2 : ton build expliqué en clair, la carte, tes minuteurs, et l’essentiel par-dessus le jeu.">
-  <meta name="theme-color" content="#0f1019">
-  <meta property="og:title" content="Atreia Hub — le compagnon de tes jeux">
-  <meta property="og:description" content="Aion 2, Diablo IV et Path of Exile 2 dans une seule appli, gratuite, pour Windows.">
-  <meta property="og:image" content="https://drrakendu78.github.io/atreia-hub/img/builds.webp">
+  <title>Atreia Hub — lance un jeu, Atreia suit</title>
+  <meta name="description" content="Atreia Hub, l’appli gratuite pour Windows qui suit le jeu que tu lances : Aion 2, Diablo IV et Path of Exile 2. Tes minuteurs, ta semaine, et ton build expliqué en clair.">
+  <meta name="theme-color" content="#0c0d14">
+  <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Atreia Hub">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Lance un jeu. Atreia suit.">
+  <meta property="og:description" content="Aion 2, Diablo IV et Path of Exile 2 dans une seule appli, gratuite, pour Windows. Ton build expliqué en clair.">
+  <meta property="og:url" content="https://drrakendu78.github.io/atreia-hub/">
+  <meta property="og:image" content="https://drrakendu78.github.io/atreia-hub/img/apercu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="preload" href="fonts/cinzel-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script>(function () { var q = window.matchMedia && window.matchMedia('(min-width: 1200px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)'); if (q && q.matches) document.documentElement.classList.add('voyage-on'); })();</script>
+  <script src="voyage.js" defer></script>
 </head>
 <body>
-  <header class="top">
-    <a class="brand" href="#haut" aria-label="Atreia Hub, haut de la page"><img src="img/logo.png" alt="" width="30" height="30"><b>Atreia Hub</b></a>
-    <nav aria-label="Sur cette page"><a href="#jeux">Les jeux</a><a href="#installer">Installer</a><a href="#nouveautes">Nouveautés</a></nav>
-    <a class="btn btn-sm" href="https://presence.stelliverse.fr/atreiahub/AtreiaHub_0.5.0_x64-setup.exe" data-dl>Télécharger</a>
+  <!-- Direction : « Lance un jeu. Atreia suit. » — une seule fenêtre de l'appli traverse la page ; chaque jeu « lancé » au
+       défilement change sa page et la couleur du fond. Captures réelles de l'appli, aucune image inventée. -->
+  <a class="aller" href="#installer">Aller au téléchargement</a>
+
+  <header class="tete">
+    <a class="marque" href="#haut" aria-label="Atreia Hub, haut de la page"><img src="img/logo.png" alt="" width="24" height="24">Atreia Hub</a>
+    <nav aria-label="Sur cette page"><a href="#nouveautes">Nouveautés</a></nav>
+    <a class="tete-dl" href="https://presence.stelliverse.fr/atreiahub/AtreiaHub_0.5.0_x64-setup.exe">Télécharger</a>
   </header>
 
   <main id="haut">
-    <section class="hero">
-      <div class="hero-txt">
-        <p class="kicker">Gratuit · Windows 10 et 11</p>
-        <h1>Le compagnon de tes jeux</h1>
-        <p class="lead">Aion&nbsp;2, Diablo&nbsp;IV et Path of Exile&nbsp;2 dans une seule appli : ton build expliqué en clair, la carte, tes minuteurs, et l’essentiel par-dessus le jeu.</p>
-        <div class="dl">
-          <a class="btn btn-lg" href="https://presence.stelliverse.fr/atreiahub/AtreiaHub_0.5.0_x64-setup.exe" data-dl>
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42L11 13.6V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
-            Télécharger pour Windows
-          </a>
-          <span class="ver">Version 0.5.0 · 10,3 Mo</span>
+    <div class="voyage">
+      <section class="hero" aria-labelledby="titre">
+        <div class="hero-in">
+          <h1 id="titre"><span class="h1-a">Lance un jeu.</span> <span class="h1-b">Atreia suit.</span></h1>
+          <div class="cote">
+            <ul class="jeux">
+              <li style="--c: #9184d9"><a href="#aion-2"><img src="img/jeux/aion.png" alt="" width="44" height="44"><b>Aion 2</b><span>Tes minuteurs, ta semaine, ton build</span></a></li>
+              <li style="--c: #d8634e"><a href="#diablo-4"><img src="img/jeux/d4.png" alt="" width="44" height="44"><b>Diablo IV</b><span>La Marée infernale, à la minute près</span></a></li>
+              <li style="--c: #3bb8c4"><a href="#path-of-exile-2"><img src="img/jeux/poe.png" alt="" width="44" height="44"><b>Path of Exile 2</b><span>Ton build, expliqué en clair</span></a></li>
+            </ul>
+            <a class="dl" href="https://presence.stelliverse.fr/atreiahub/AtreiaHub_0.5.0_x64-setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger pour Windows</a>
+            <p class="meta">Gratuit · 10,3&nbsp;Mo · version 0.5.0</p>
+          </div>
+          <p class="defile"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-5.5-5.5M12 19l5.5-5.5"/></svg></i>Fais défiler&nbsp;: lance Aion&nbsp;2, et regarde l’appli le suivre</p>
         </div>
-        <p class="hint">Installée une fois, l’appli se met à jour toute seule.</p>
-      </div>
-      <figure class="hero-img">
-        <img src="img/builds.webp" width="1440" height="1000" alt="L’onglet Builds de Path of Exile 2 dans Atreia Hub : les compétences du guide, marquées « déjà mis » ou « le prochain à prendre » d’après ton perso.">
-      </figure>
-    </section>
+      </section>
 
-    <section class="jeux" id="jeux" aria-labelledby="jeux-titre">
-      <h2 id="jeux-titre">Trois jeux, une appli</h2>
-      <p class="sub">Atreia Hub reconnaît le jeu que tu lances et ouvre sa page toute seule.</p>
-      <div class="cards">
-        <article class="card" style="--c: #9184d9">
-          <header><img src="img/jeux/aion.png" alt="" width="44" height="44"><h3>Aion 2</h3></header>
+      <div class="scene">
+        <div class="fonds" aria-hidden="true"><i class="fond fond-0"></i><i class="fond fond-aion"></i><i class="fond fond-d4"></i><i class="fond fond-poe"></i></div>
+        <div class="cadre" aria-hidden="true"></div>
+
+        <figure class="vue vue-0 on">
+          <img class="vue-img" src="img/app/general.webp" srcset="img/app/general.webp 1440w, img/app/general@2x.webp 2880w" sizes="(min-width: 1200px) 92vw, 100vw" width="1440" height="1000" fetchpriority="high" decoding="async" alt="La fenêtre d’Atreia Hub sur son accueil « Tous tes jeux » : aucun jeu lancé, les prochains événements d’Aion 2 et de Diablo IV, et la semaine en cours.">
+          <img class="zoom zoom-coupe" src="img/app/general-zoom.webp" width="424" height="97" loading="lazy" decoding="async" alt="">
+        </figure>
+
+        <article class="chap" id="aion-2" data-jeu="aion">
+          <div class="chap-txt">
+            <p class="chap-jeu"><img src="img/jeux/aion.png" alt="" width="40" height="40">Tu lances Aion&nbsp;2</p>
+            <h2>Tes minuteurs, ta semaine, ton build.</h2>
+            <p>Kaira, la Faille, l’arène&nbsp;: tu vois ce qui est en cours et ce qui arrive, à la minute près. Ta semaine se coche en un clic, et ton build reste sous les yeux.</p>
+          </div>
+          <figure class="vue">
+            <img class="vue-img" src="img/app/aion.webp" srcset="img/app/aion.webp 1440w, img/app/aion@2x.webp 2880w" sizes="(min-width: 1200px) 70vw, (min-width: 900px) 62vw, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="L’accueil d’Aion 2 dans Atreia Hub : l’événement en cours et son compte à rebours, les prochains minuteurs, la semaine à cocher et le build du perso.">
+            <img class="zoom" src="img/app/aion-zoom.webp" width="380" height="146" loading="lazy" decoding="async" alt="">
+          </figure>
+        </article>
+
+        <article class="chap" id="diablo-4" data-jeu="d4">
+          <div class="chap-txt">
+            <p class="chap-jeu"><img src="img/jeux/d4.png" alt="" width="40" height="40">Tu lances Diablo&nbsp;IV</p>
+            <h2>La Marée infernale, à la minute près.</h2>
+            <p>Un coup d’œil suffit&nbsp;: la Marée est en cours, et voilà le temps qu’il reste. Juste à côté, ta liste d’objectifs, les builds de ta classe et la carte de Sanctuaire.</p>
+          </div>
+          <figure class="vue">
+            <img class="vue-img" src="img/app/d4.webp" srcset="img/app/d4.webp 1440w, img/app/d4@2x.webp 2880w" sizes="(min-width: 1200px) 70vw, (min-width: 900px) 62vw, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="L’accueil de Diablo IV : la Marée infernale en cours avec le temps restant, la liste d’objectifs, les builds de la classe et la carte de Sanctuaire.">
+            <img class="zoom zoom-coupe" src="img/app/d4-zoom.webp" width="424" height="130" loading="lazy" decoding="async" alt="">
+          </figure>
+        </article>
+
+        <article class="chap" id="path-of-exile-2" data-jeu="poe">
+          <div class="chap-txt">
+            <p class="chap-jeu"><img src="img/jeux/poe.png" alt="" width="40" height="40">Tu lances Path of Exile&nbsp;2</p>
+            <h2>Ton build, expliqué en clair.</h2>
+            <p>Un build de Mobalytics ou de poe.ninja s’installe en un clic. Chaque carte te dit «&nbsp;déjà mis&nbsp;», «&nbsp;meilleur que demandé&nbsp;», ou ce qu’il te reste à changer.</p>
+          </div>
+          <figure class="vue">
+            <img class="vue-img" src="img/app/poe-builds.webp" srcset="img/app/poe-builds.webp 1440w, img/app/poe-builds@2x.webp 2880w" sizes="(min-width: 1200px) 70vw, (min-width: 900px) 62vw, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="L’onglet Builds de Path of Exile 2 : les compétences du guide et leurs supports, chacune marquée « déjà mis » ou « le prochain à prendre ».">
+            <img class="zoom" src="img/app/poe-builds-zoom.webp" width="510" height="203" loading="lazy" decoding="async" alt="">
+          </figure>
+        </article>
+
+        <article class="chap" id="equipement" data-jeu="poe">
+          <div class="chap-txt">
+            <p class="chap-jeu"><img src="img/jeux/poe.png" alt="" width="40" height="40">Path of Exile&nbsp;2 · ton équipement</p>
+            <h2>Ton équipement, comme dans le jeu.</h2>
+            <p>Chaque pièce est à sa place, sur le vrai panneau de ton inventaire. Une coche&nbsp;: c’est bon. Une flèche&nbsp;: c’est mieux que ce que le guide demande. Un œil&nbsp;: c’est la pièce à changer en premier.</p>
+          </div>
+          <figure class="vue">
+            <img class="vue-img" src="img/app/poe-equipement.webp" srcset="img/app/poe-equipement.webp 1440w, img/app/poe-equipement@2x.webp 2880w" sizes="(min-width: 1200px) 70vw, (min-width: 900px) 62vw, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="L’accueil de Path of Exile 2 : l’équipement du perso posé sur le panneau Inventaire du jeu, chaque pièce marquée face au guide.">
+            <img class="zoom" src="img/app/poe-equipement-zoom.webp" width="495" height="367" loading="lazy" decoding="async" alt="">
+          </figure>
+        </article>
+
+        <article class="chap" id="arbre" data-jeu="poe">
+          <div class="chap-txt">
+            <p class="chap-jeu"><img src="img/jeux/poe.png" alt="" width="40" height="40">Path of Exile&nbsp;2 · ton arbre</p>
+            <h2>L’arbre, avec les choix de l’auteur.</h2>
+            <p>Tes points pris, ceux qu’il te reste et les prochains possibles, sur l’arbre officiel. Sur chaque «&nbsp;+&nbsp;», Atreia te dit ce que l’auteur du build a pris&nbsp;: Force, Dextérité ou Intelligence.</p>
+          </div>
+          <figure class="vue">
+            <img class="vue-img" src="img/app/poe-arbre.webp" srcset="img/app/poe-arbre.webp 1440w, img/app/poe-arbre@2x.webp 2880w" sizes="(min-width: 1200px) 70vw, (min-width: 900px) 62vw, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="L’arbre des passifs officiel : les points pris, ceux qu’il reste, et les choix Force, Dextérité ou Intelligence de l’auteur sur les points « + ».">
+            <img class="zoom" src="img/app/poe-arbre-zoom.webp" width="560" height="420" loading="lazy" decoding="async" alt="">
+          </figure>
+        </article>
+
+        <div class="toasts" aria-hidden="true">
+          <p class="toast" data-jeu="aion"><i></i>Aion 2 détecté <span>· Atreia ouvre sa page</span></p>
+          <p class="toast" data-jeu="d4"><i></i>Diablo IV détecté <span>· Atreia ouvre sa page</span></p>
+          <p class="toast" data-jeu="poe"><i></i>Path of Exile 2 détecté <span>· Atreia ouvre sa page</span></p>
+        </div>
+
+        <nav class="etapes" aria-label="Étapes du tour">
+          <a href="#aion-2" data-jeu="aion" aria-label="Aion 2 : minuteurs, semaine, build"><i></i></a>
+          <a href="#diablo-4" data-jeu="d4" aria-label="Diablo IV : la Marée infernale"><i></i></a>
+          <a href="#path-of-exile-2" data-jeu="poe" aria-label="Path of Exile 2 : ton build"><i></i></a>
+          <a href="#equipement" data-jeu="poe" aria-label="Path of Exile 2 : ton équipement"><i></i></a>
+          <a href="#arbre" data-jeu="poe" aria-label="Path of Exile 2 : ton arbre"><i></i></a>
+          <span class="etapes-noms" aria-hidden="true"><span data-jeu="aion">Aion 2</span> · <span data-jeu="d4">Diablo IV</span> · <span data-jeu="poe">Path of Exile 2</span></span>
+        </nav>
+      </div>
+      <div class="piste" aria-hidden="true"></div>
+    </div>
+
+    <section class="dedans" id="jeux" aria-labelledby="dedans-titre">
+      <h2 id="dedans-titre">Tout ce qu’il y a dedans</h2>
+      <p class="dedans-sub">L’appli reconnaît le jeu que tu lances et ouvre sa page toute seule.</p>
+      <div class="cols">
+        <section style="--c: #9184d9" aria-labelledby="col-aion">
+          <h3 id="col-aion"><img src="img/jeux/aion.png" alt="" width="36" height="36" loading="lazy">Aion 2</h3>
           <ul>
-            <li>Ton perso lu sur l’API officielle : équipement, Daevanion, classement.</li>
-            <li>Un assistant qui lit ton écran : spécialisations, Daevanion, inventaire, une étape à la fois.</li>
+            <li>Ton perso lu sur l’API officielle&nbsp;: équipement, Daevanion, classement.</li>
+            <li>Un assistant qui lit ton écran&nbsp;: spécialisations, Daevanion, inventaire, une étape à la fois.</li>
             <li>La carte interactive, des guides, et les minuteurs (Kaira, Faille, réinitialisations).</li>
           </ul>
-        </article>
-        <article class="card" style="--c: #d8634e">
-          <header><img src="img/jeux/d4.png" alt="" width="44" height="44"><h3>Diablo IV</h3></header>
+        </section>
+        <section style="--c: #d8634e" aria-labelledby="col-d4">
+          <h3 id="col-d4"><img src="img/jeux/d4.png" alt="" width="36" height="36" loading="lazy">Diablo IV</h3>
           <ul>
             <li>La Marée infernale à l’heure près.</li>
             <li>La carte de Sanctuaire dans l’appli.</li>
             <li>Les guides de builds par classe, et ta liste d’objectifs.</li>
           </ul>
-        </article>
-        <article class="card" style="--c: #3bb8c4">
-          <header><img src="img/jeux/poe.png" alt="" width="44" height="44"><h3>Path of Exile 2</h3></header>
+        </section>
+        <section style="--c: #3bb8c4" aria-labelledby="col-poe">
+          <h3 id="col-poe"><img src="img/jeux/poe.png" alt="" width="36" height="36" loading="lazy">Path of Exile 2</h3>
           <ul>
             <li>Un build de Mobalytics ou de poe.ninja s’installe en un clic, et l’appli l’explique étape par étape.</li>
-            <li>Path of Building 2 suit ton perso : chaque carte dit « déjà mis », « meilleur que demandé » ou ce qu’il reste à changer.</li>
+            <li>Path of Building 2 suit ton perso&nbsp;: chaque carte dit «&nbsp;déjà mis&nbsp;», «&nbsp;meilleur que demandé&nbsp;» ou ce qu’il reste à changer.</li>
             <li>Ton équipement comme dans le jeu, l’arbre officiel, la carte des actes, l’économie, et le filtre à butin installé tout seul.</li>
           </ul>
-        </article>
+        </section>
       </div>
+      <p class="dedans-plus">Et l’essentiel s’affiche par-dessus le jeu&nbsp;: carte, minuteurs, checklist, guides, bloc-notes.</p>
     </section>
 
-    <section class="shots" aria-label="Captures d’écran">
-      <figure>
-        <img src="img/equipement.webp" width="930" height="410" loading="lazy" alt="Ton équipement de Path of Exile 2 posé sur le panneau Inventaire du jeu, avec ce qu’il reste à changer face à ton guide.">
-        <figcaption>Ton équipement, comme dans le jeu, comparé à ton guide.</figcaption>
-      </figure>
-      <figure>
-        <img src="img/arbre.webp" width="1040" height="600" loading="lazy" alt="L’arbre des passifs officiel avec les points du guide, et les choix Force, Dextérité ou Intelligence de l’auteur sur les points « + ».">
-        <figcaption>L’arbre officiel : les points du guide, et ce que l’auteur prend sur chaque point « + ».</figcaption>
-      </figure>
-    </section>
-
-    <section class="install" id="installer" aria-labelledby="installer-titre">
-      <h2 id="installer-titre">Installer en 3 étapes</h2>
-      <ol>
-        <li><b>Télécharge</b> avec le bouton « Télécharger pour Windows ».</li>
-        <li><b>Ouvre le fichier</b> AtreiaHub-setup.exe. Si Windows affiche « Windows a protégé votre ordinateur », clique <b>« Informations complémentaires »</b>, puis <b>« Exécuter quand même »</b> : l’appli est récente, Windows ne la connaît pas encore.</li>
+    <section class="poser" id="installer" aria-labelledby="installer-titre">
+      <div class="poser-a">
+        <h2 id="installer-titre"><span>Installe-le une fois.</span> Il se met à jour tout seul.</h2>
+        <a class="dl dl-xl" href="https://presence.stelliverse.fr/atreiahub/AtreiaHub_0.5.0_x64-setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger pour Windows</a>
+        <p class="meta">Gratuit · Windows 10 et 11 · 10,3&nbsp;Mo · version 0.5.0</p>
+      </div>
+      <ol class="etapes-install">
+        <li><b>Télécharge</b> avec le bouton «&nbsp;Télécharger pour Windows&nbsp;».</li>
+        <li><b>Ouvre le fichier</b> téléchargé. Si Windows affiche «&nbsp;Windows a protégé votre ordinateur&nbsp;», clique <b>«&nbsp;Informations complémentaires&nbsp;»</b>, puis <b>«&nbsp;Exécuter quand même&nbsp;»</b>&nbsp;: l’appli est récente, Windows ne la connaît pas encore.</li>
         <li><b>C’est tout.</b> Atreia Hub se lance, et les versions suivantes arrivent toutes seules.</li>
       </ol>
     </section>
 
     <section class="notes" id="nouveautes" aria-labelledby="nouveautes-titre">
-      <h2 id="nouveautes-titre">Nouveautés de la dernière version</h2>
-      <div class="notes-box" data-notes>
-        <p>Nouvel espace Path of Exile 2 : builds expliqués en clair, Path of Building 2 suivi, ton équipement sur le panneau du jeu, l’arbre officiel, le filtre à butin installé tout seul.</p>
-      </div>
-      
+      <h2 id="nouveautes-titre">Nouveautés de la 0.5.0</h2>
+      <p class="notes-tete">Nouvel espace Path of Exile&nbsp;2.</p>
+      <dl>
+        <dt>Builds</dt>
+        <dd>Télécharge un build sur Mobalytics ou poe.ninja depuis l’appli, il s’installe tout seul dans le planificateur du jeu, et l’appli l’explique en clair, étape par étape&nbsp;: tes compétences avec leurs supports, ton équipement dans le panneau du jeu, l’arbre des passifs officiel (avec les choix Force, Dextérité ou Intelligence de l’auteur), l’Esprit, les recherches à copier chez le marchand. Path of Building&nbsp;2 s’installe depuis l’appli et suit ton perso&nbsp;: chaque carte dit «&nbsp;déjà mis&nbsp;», «&nbsp;meilleur que demandé&nbsp;» ou ce qu’il reste à changer. Le filtre à butin du guide s’installe tout seul aussi.</dd>
+        <dt>Accueil</dt>
+        <dd>Ton équipement comme dans le jeu, ta campagne, ta session, l’économie et les nouveautés du jeu. Carte des actes avec le plan de chaque zone, alertes par-dessus le jeu, et l’objet que tu copies (Ctrl+C) ou survoles comparé à ton guide.</dd>
+      </dl>
     </section>
   </main>
 
   <footer class="bas">
-    <p>Atreia Hub est une appli de fan, gratuite. Elle n’est affiliée ni à NCSoft, ni à Blizzard Entertainment, ni à Grinding Gear Games ; les noms, logos et images des jeux appartiennent à leurs éditeurs.</p>
+    <p>Atreia Hub est une appli de fan, gratuite. Elle n’est affiliée ni à NCSoft, ni à Blizzard Entertainment, ni à Grinding Gear Games&nbsp;; les noms, logos et images des jeux appartiennent à leurs éditeurs.</p>
   </footer>
-
 </body>
 </html>

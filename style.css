@@ -203,6 +203,7 @@ html:not(.js) .tete { padding-block: 12px; background: rgba(12, 13, 20, .92); bo
 .notes dl { margin: 26px 0 0; max-width: 78ch; }
 .notes dt { margin-top: 22px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--texte-3); }
 .notes dd { margin: 8px 0 0; font-size: 15.5px; line-height: 1.65; color: var(--texte-2); }
+.notes-p { margin: 22px 0 0; max-width: 78ch; font-size: 15.5px; line-height: 1.65; color: var(--texte-2); }
 .bas { padding: 26px var(--bord) 40px; border-top: 1px solid var(--trait); }
 .bas p { margin: 0; max-width: 90ch; font-size: 13px; line-height: 1.6; color: var(--texte-3); }
 

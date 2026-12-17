@@ -23,6 +23,7 @@
   <link rel="stylesheet" href="style.css">
   <script>(function () { document.documentElement.classList.add('js'); var q = window.matchMedia && window.matchMedia('(min-width: 1200px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)'); if (q && q.matches) document.documentElement.classList.add('voyage-on'); })();</script>
   <script src="voyage.js" defer></script>
+  <script src="version.js" defer></script>
 </head>
 <body>
   <!-- Direction : « Lance un jeu. Atreia suit. » — une seule fenêtre de l'appli traverse la page ; chaque jeu « lancé » au
@@ -32,7 +33,7 @@
   <header class="tete">
     <a class="marque" href="#haut" aria-label="Atreia Hub, haut de la page"><img src="img/logo.png" alt="" width="24" height="24">Atreia Hub</a>
     <nav aria-label="Sur cette page"><a href="#nouveautes">Nouveautés</a></nav>
-    <a class="tete-dl" href="https://presence.stelliverse.fr/atreiahub/AtreiaHub_0.5.1_x64-setup.exe">Télécharger</a>
+    <a class="tete-dl" href="https://github.com/drrakendu78/atreia-hub/releases/latest/download/AtreiaHub-setup.exe">Télécharger</a>
   </header>
 
   <main id="haut">
@@ -46,8 +47,8 @@
               <li style="--c: #d8634e"><a href="#diablo-4"><img src="img/jeux/d4.png" alt="" width="44" height="44"><b>Diablo IV</b><span>La Marée infernale, à la minute près</span></a></li>
               <li style="--c: #3bb8c4"><a href="#path-of-exile-2"><img src="img/jeux/poe.png" alt="" width="44" height="44"><b>Path of Exile 2</b><span>Ton build, expliqué en clair</span></a></li>
             </ul>
-            <a class="dl" href="https://presence.stelliverse.fr/atreiahub/AtreiaHub_0.5.1_x64-setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger pour Windows</a>
-            <p class="meta">Gratuit · 10,3&nbsp;Mo · version 0.5.1</p>
+            <a class="dl" href="https://github.com/drrakendu78/atreia-hub/releases/latest/download/AtreiaHub-setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger pour Windows</a>
+            <p class="meta">Gratuit · <span data-ver>dernière version</span></p>
           </div>
           <p class="defile"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-5.5-5.5M12 19l5.5-5.5"/></svg></i>Fais défiler&nbsp;: lance Aion&nbsp;2, et regarde l’appli le suivre</p>
         </div>
@@ -175,8 +176,8 @@
     <section class="poser" id="installer" aria-labelledby="installer-titre">
       <div class="poser-a">
         <h2 id="installer-titre"><span>Installe-le une fois.</span> Il se met à jour tout seul.</h2>
-        <a class="dl dl-xl" href="https://presence.stelliverse.fr/atreiahub/AtreiaHub_0.5.1_x64-setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger pour Windows</a>
-        <p class="meta">Gratuit · Windows 10 et 11 · 10,3&nbsp;Mo · version 0.5.1</p>
+        <a class="dl dl-xl" href="https://github.com/drrakendu78/atreia-hub/releases/latest/download/AtreiaHub-setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger pour Windows</a>
+        <p class="meta">Gratuit · Windows 10 et 11 · <span data-ver>dernière version</span></p>
       </div>
       <ol class="etapes-install">
         <li><b>Télécharge</b> avec le bouton «&nbsp;Télécharger pour Windows&nbsp;».</li>
@@ -186,16 +187,9 @@
     </section>
 
     <section class="notes" id="nouveautes" aria-labelledby="nouveautes-titre">
-      <h2 id="nouveautes-titre">Nouveautés de la 0.5.1</h2>
-      <p class="notes-tete">Path of Exile&nbsp;2&nbsp;: mieux ou moins bien que ce que tu portes, dit directement sur le jeu.</p>
-      <dl>
-        <dt>Sur le jeu</dt>
-        <dd>Quand le jeu montre l’objet survolé à côté du tien, Atreia l’encadre et donne son verdict&nbsp;: à équiper, à laisser, à peser, ou à garder pour un niveau plus haut. Chaque ligne qui change est numérotée sur la bulle, et un panneau à côté dit ce que tu gagnes et ce que tu perds, avec les vraies valeurs&nbsp;: dégâts par seconde, caractéristiques, résistances, compétences données par l’objet (en gris tant que ton perso n’a pas le niveau). Ce qui compte pour ton build ressort, et le prix des deux objets sur le marché s’affiche. Un objet seul&nbsp;: son prix et ce qu’en dit ton guide, posés sous la bulle.</dd>
-        <dt>Carte</dt>
-        <dd>Le panneau Zone dit où aller ensuite, avec le nom des zones en français et leur niveau.</dd>
-        <dt>Lecture des bulles</dt>
-        <dd>Plus sûre et plus rapide&nbsp;: le nom des objets se lit en 4K, et les repères ne clignotent plus.</dd>
-      </dl>
+      <!-- Titre et texte remplacés par les notes de la dernière release GitHub (version.js) ; sans elles, ce lien. -->
+      <h2 id="nouveautes-titre">Nouveautés</h2>
+      <p class="notes-tete" data-notes>Ce que change chaque version&nbsp;: <a href="https://github.com/drrakendu78/atreia-hub/releases">la liste des versions</a>.</p>
     </section>
   </main>
 
